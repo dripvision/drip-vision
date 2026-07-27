@@ -3,86 +3,341 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DRIP VISION | O óculos cyberpunk de luxo</title>
-    <meta name="description" content="DRIP VISION X1 - Eclipse. Estética futurista, streetwear e luxo acessível. Não é só óculos. É DRIP.">
+    <title>DRIP VISION — Alta Ótica e Design Minimalista</title>
+    <meta name="description" content="Óculos de sol e armações de luxo minimalista. Design arquitetônico e presença atemporal.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- 1. HERO -->
-    <header class="hero">
+
+    <!-- 1. NAVIGATION BAR (TRANSPARENT -> SOLID ON SCROLL) -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#colecao">COLEÇÃO</a>
+                <a href="#manifesto">MANIFESTO</a>
+                <a href="#sobre">SOBRE</a>
+            </div>
+            <div class="nav-center">
+                <a href="#" class="brand-logo">DRIP VISION</a>
+            </div>
+            <div class="nav-right">
+                <button class="nav-icon-btn" id="search-btn" aria-label="Buscar">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <a href="#" class="nav-icon-btn" aria-label="Conta">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+                <button class="nav-icon-btn cart-btn" id="open-cart" aria-label="Carrinho">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="hero-section">
+        <div class="hero-bg-container">
+            <img src="public/hero_luxury.png" alt="DRIP VISION Óculos de Luxo" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
         <div class="hero-content">
-            <h1 class="headline">
-                <span class="text-glow">NÃO É SÓ ÓCULOS.</span><br>
-                É DRIP.
-            </h1>
-            <p class="subheadline">Visão de quem domina</p>
-            <a href="#produto" class="btn btn-primary">COMPRAR AGORA</a>
+            <h1 class="hero-title">VEJA ALÉM.</h1>
+            <p class="hero-subtitle">Óculos de alta costura projetados para quem define a sua própria presença.</p>
+            <a href="#colecao" class="btn btn-primary">EXPLORAR COLEÇÃO</a>
         </div>
     </header>
 
-    <!-- 2. PROVA SOCIAL -->
-    <section class="social-proof">
-        <div class="stars">⭐⭐⭐⭐⭐</div>
-        <p>+1.000 clientes satisfeitos</p>
-    </section>
+    <!-- 3. FEATURED COLLECTION -->
+    <section id="colecao" class="section featured-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">CURADORIA</span>
+                <h2 class="section-title">COLEÇÃO DESTAQUE</h2>
+                <p class="section-desc">Silhuetas atemporais esculpidas com precisão arquitetônica.</p>
+            </div>
+            
+            <div class="featured-grid">
+                <!-- Product 1 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-01-eclipse/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-01 ECLIPSE" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-01 ECLIPSE Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-01" data-name="DV-01 ECLIPSE" data-price="1290">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-01 ECLIPSE</h3>
+                        <p class="product-meta">Acetato Preto Fosco | Lentes Polarizadas Dark</p>
+                        <span class="product-price">R$ 1.290</span>
+                    </div>
+                </div>
 
-    <!-- 3. BENEFÍCIOS -->
-    <section class="benefits">
-        <div class="benefit-item">
-            <span class="icon">🚚</span>
-            <p>Frete Grátis</p>
-        </div>
-        <div class="benefit-item">
-            <span class="icon">🔥</span>
-            <p>Estilo Premium</p>
-        </div>
-        <div class="benefit-item">
-            <span class="icon">🔒</span>
-            <p>Compra Segura</p>
-        </div>
-    </section>
+                <!-- Product 2 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-02-monolith/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-02 MONOLITH" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-02 MONOLITH Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-02" data-name="DV-02 MONOLITH" data-price="1450">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-02 MONOLITH</h3>
+                        <p class="product-meta">Estrutura Titânio Titânio Prata | Edição Limitada</p>
+                        <span class="product-price">R$ 1.450</span>
+                    </div>
+                </div>
 
-    <!-- 4. PRODUTO PRINCIPAL -->
-    <section id="produto" class="product-showcase">
-        <h2 class="product-name">DRIP VISION X1 <span class="text-glow">– Eclipse</span></h2>
-        <div class="product-card">
-            <img src="public/drip_vision_x1.png" alt="Óculos DRIP VISION X1 Eclipse" class="product-image">
-            <div class="product-info">
-                <p class="price">R$ 299,90</p>
-                <button class="btn btn-glow">COMPRAR</button>
+                <!-- Product 3 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-03-phantom/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-03 PHANTOM" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-03 PHANTOM Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-03" data-name="DV-03 PHANTOM" data-price="1180">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-03 PHANTOM</h3>
+                        <p class="product-meta">Perfil Minimalista | Haste Metálica Ultra-Leve</p>
+                        <span class="product-price">R$ 1.180</span>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-04-spectrum/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-04 SPECTRUM" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-04 SPECTRUM Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-04" data-name="DV-04 SPECTRUM" data-price="1390">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-04 SPECTRUM</h3>
+                        <p class="product-meta">Lentes Antirreflexo Prata | Acabamento Artesanal</p>
+                        <span class="product-price">R$ 1.390</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- 5. OFERTA / URGÊNCIA -->
-    <section class="urgency">
-        <h3>🔥 OFERTA LIMITADA</h3>
-        <p>Últimas unidades disponíveis</p>
-        <div id="countdown" class="countdown">00:15:00</div>
-    </section>
-
-    <!-- 6. GARANTIA -->
-    <section class="guarantee">
-        <div class="guarantee-box">
-            <span class="icon large">🛡️</span>
-            <h3>7 Dias de Garantia</h3>
-            <p>Compra 100% segura. Risco zero.</p>
+    <!-- 4. BRAND MANIFESTO -->
+    <section id="manifesto" class="manifesto-section">
+        <div class="manifesto-content">
+            <span class="section-tag light">NOSSA FILOSOFIA</span>
+            <blockquote class="manifesto-text">
+                "Nossa filosofia é simples.<br>O design que fala antes das palavras."
+            </blockquote>
+            <p class="manifesto-subtext">
+                Desenvolvido para elevar a sua presença diária. Sem excessos, sem ornamentos desnecessários. Apenas linhas puras, proporções arquitetônicas e materiais de padrão internacional.
+            </p>
         </div>
     </section>
 
-    <!-- 7. CTA FINAL -->
-    <section class="final-cta">
-        <h2>ESSE ÓCULOS MUDA SUA PRESENÇA.</h2>
-        <p>Você não tá preparado pra isso.</p>
-        <a href="#produto" class="btn btn-primary btn-large">GARANTIR O MEU</a>
+    <!-- 5. BEST SELLERS -->
+    <section class="section best-sellers-section">
+        <div class="container">
+            <div class="section-header flex-between">
+                <div>
+                    <span class="section-tag">CATÁLOGO</span>
+                    <h2 class="section-title">MAIS VENDIDOS</h2>
+                </div>
+                <a href="#colecao" class="text-link">VER TODOS OS MODELOS &rarr;</a>
+            </div>
+
+            <div class="product-grid-compact">
+                <!-- Item 1 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-01-eclipse/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-01 ECLIPSE" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-01 ECLIPSE Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-01" data-name="DV-01 ECLIPSE" data-price="1290">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-01 ECLIPSE</h3>
+                        <span class="product-price">R$ 1.290</span>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-02-monolith/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-02 MONOLITH" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-02 MONOLITH Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-02" data-name="DV-02 MONOLITH" data-price="1450">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-02 MONOLITH</h3>
+                        <span class="product-price">R$ 1.450</span>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="luxury-card" data-nuvemshop-link="https://sua-loja.nuvemshop.com.br/produtos/dv-03-phantom/">
+                    <div class="card-image-wrap">
+                        <img src="public/product_luxury_1.png" alt="DV-03 PHANTOM" class="card-img primary-img">
+                        <img src="public/product_luxury_1_alt.png" alt="DV-03 PHANTOM Detalhe" class="card-img secondary-img">
+                        <button class="quick-add-btn" data-id="dv-03" data-name="DV-03 PHANTOM" data-price="1180">COMPRA RÁPIDA</button>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="product-name">DV-03 PHANTOM</h3>
+                        <span class="product-price">R$ 1.180</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 DRIP VISION. Todos os direitos reservados.</p>
+    <!-- 6. LIFESTYLE BANNER -->
+    <section class="lifestyle-banner-section">
+        <img src="public/lifestyle_campaign.png" alt="DRIP VISION Campanha" class="lifestyle-img">
+        <div class="lifestyle-overlay"></div>
+        <div class="lifestyle-content">
+            <span class="section-tag light">CAMPANHA 2026</span>
+            <h2 class="lifestyle-title">PRESENÇA ATEMPORAL.</h2>
+            <p class="lifestyle-subtitle">Desenhado para elevar o seu estilo. Design minimalista, impacto máximo.</p>
+        </div>
+    </section>
+
+    <!-- 7. WHY DRIP VISION -->
+    <section class="section pillars-section" id="sobre">
+        <div class="container">
+            <div class="pillars-grid">
+                <div class="pillar-item">
+                    <div class="pillar-number">01</div>
+                    <h3 class="pillar-title">Materiais de Excelência</h3>
+                    <p class="pillar-desc">Acetato japonês de alta densidade e hastes em titânio cirúrgico usinadas com precisão milimétrica.</p>
+                </div>
+                <div class="pillar-item">
+                    <div class="pillar-number">02</div>
+                    <h3 class="pillar-title">Envio Expresso & Seguro</h3>
+                    <p class="pillar-desc">Entrega garantida em caixa rígida selada, com rastreamento detalhado até o seu endereço.</p>
+                </div>
+                <div class="pillar-item">
+                    <div class="pillar-number">03</div>
+                    <h3 class="pillar-title">Garantia de Satisfação</h3>
+                    <p class="pillar-desc">Período de 7 dias para experimentação e devolução descomplicada sem perguntas adicionais.</p>
+                </div>
+                <div class="pillar-item">
+                    <div class="pillar-number">04</div>
+                    <h3 class="pillar-title">Edições Curadas</h3>
+                    <p class="pillar-desc">Produção em tiragens limitadas para garantir exclusividade e controle de qualidade supremo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. REVIEWS -->
+    <section class="section reviews-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">DEPOIMENTOS</span>
+                <h2 class="section-title">RECONHECIMENTO DE CLIENTES</h2>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-rating">★★★★★</div>
+                    <blockquote class="review-quote">
+                        "Excepcional. A sensação de peso, a dobradiça de titânio e o acabamento do acetato superam qualquer óculo de grife europeia que já tive."
+                    </blockquote>
+                    <span class="review-author">— Gabriel M., São Paulo</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-rating">★★★★★</div>
+                    <blockquote class="review-quote">
+                        "O design minimalista é impecável. Transmite uma elegância sóbria sem precisar de logotipos chamativos. Virei cliente fiel."
+                    </blockquote>
+                    <span class="review-author">— Rodrigo V., Rio de Janeiro</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-rating">★★★★★</div>
+                    <blockquote class="review-quote">
+                        "Entrega ultra rápida e a embalagem da marca parece uma obra de arte arquitetônica. Experiência de compra inigualável."
+                    </blockquote>
+                    <span class="review-author">— Lucas K., Curitiba</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. INSTAGRAM GALLERY -->
+    <section class="instagram-section">
+        <div class="insta-grid">
+            <div class="insta-item"><img src="public/hero_luxury.png" alt="DRIP VISION Instagram 1"></div>
+            <div class="insta-item"><img src="public/product_luxury_1.png" alt="DRIP VISION Instagram 2"></div>
+            <div class="insta-item"><img src="public/lifestyle_campaign.png" alt="DRIP VISION Instagram 3"></div>
+            <div class="insta-item"><img src="public/product_luxury_1_alt.png" alt="DRIP VISION Instagram 4"></div>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-newsletter">
+                    <h3 class="footer-heading">CONVITES EXCLUSIVOS</h3>
+                    <p class="footer-text">Cadastre-se para receber acesso antecipado a novos lotes e lançamentos privados.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Obrigado. Seu e-mail foi cadastrado com sucesso.');">
+                        <input type="email" placeholder="Seu endereço de e-mail" required class="newsletter-input">
+                        <button type="submit" class="btn btn-secondary">INSCREVER</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4 class="col-title">COLEÇÃO</h4>
+                    <ul>
+                        <li><a href="#colecao">DV-01 ECLIPSE</a></li>
+                        <li><a href="#colecao">DV-02 MONOLITH</a></li>
+                        <li><a href="#colecao">DV-03 PHANTOM</a></li>
+                        <li><a href="#colecao">DV-04 SPECTRUM</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="col-title">INSTITUCIONAL</h4>
+                    <ul>
+                        <li><a href="#manifesto">Manifesto da Marca</a></li>
+                        <li><a href="#sobre">Materiais & Engenharia</a></li>
+                        <li><a href="#">Sustentabilidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="col-title">ATENDIMENTO</h4>
+                    <ul>
+                        <li><a href="#">Fale Conosco</a></li>
+                        <li><a href="#">Política de Envio</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Termos de Serviço</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-brand">DRIP VISION</div>
+                <div class="footer-copy">&copy; 2026 DRIP VISION. Todos os direitos reservados. Design Minimalista & Luxo Contemporâneo.</div>
+            </div>
+        </div>
     </footer>
+
+    <!-- DRAWER DE COMPRA RÁPIDA / CARRINHO -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="drawer-header">
+            <h3>SEU CARRINHO</h3>
+            <button class="close-drawer-btn" id="close-cart">&times;</button>
+        </div>
+        <div class="drawer-body" id="drawer-items">
+            <p class="empty-cart-msg">Seu carrinho está vazio.</p>
+        </div>
+        <div class="drawer-footer">
+            <div class="drawer-subtotal">
+                <span>SUBTOTAL:</span>
+                <span id="drawer-total-price">R$ 0</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">FINALIZAR NA NUVEMSHOP</button>
+        </div>
+    </aside>
 
     <script src="main.js"></script>
 </body>
